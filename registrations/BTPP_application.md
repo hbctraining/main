@@ -73,5 +73,5 @@ An up-to-date CV, including your current position, advisor and publications
 These materials will be used to assess your fit with the program’s goals, your current level of bioinformatics and teaching experience and your potential to benefit from and contribute to the Bioinformatics Teaching Practitioners Program.
 
 If you have any questions regarding your eligibility to apply to the program or other questions regarding the Bioinformatics Teaching Practitioners Program, please reach out to hbctraining@hsph.harvard.edu.
+
 We look forward to receiving your application.
- 
