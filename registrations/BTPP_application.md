@@ -35,7 +35,7 @@ Each Practitioner will develop a 2.5-hour training session on a published bioinf
 
 ## Eligibility
 
-The Bioinformatics Teaching Practitioners Program is targeted at Ph.D. candidates and postdoctoral researchers from either HMS whose advisor has grants administered by Gordon Hall or HCC. The program represents an eight-month commitment, so applicants should confirm that they will have appropriate funding and advisor support for the full duration of the program. This program does not provide any funding or stipend.
+The Bioinformatics Teaching Practitioners Program is targeted at postdoctoral researchers from either HMS whose advisor has grants administered by Gordon Hall or HCC. The program represents an seven-month commitment, so applicants should confirm that they will have appropriate funding and advisor support for the full duration of the program. This program does not provide any funding or stipend.
 
 Participation is expected to occur during normal working hours with advisor approval. The workload represents 1-2 hours per month for six months when discussing teaching practices, but closer to 20-25 hours for the two months when the Practitioners participate in co-teaching a workshop as well as when they are developing and implementing their Capstone training session. The total time commitment is approximately 60 hours.
 
@@ -50,7 +50,7 @@ Prior teaching experience is welcome but not required.
 
 ## Applying
 
-Review of applications for the Bioinformatics Teaching Practitioners Program will begin on November 30th. Decisions will be finalized by December 18th and the program will begin in January 2027. Two applicants will be selected to enter the Bioinformatics Teaching Practitioners Program.
+Applications are due on December 16th. Decisions for acceptance to the Bioinformatics Teaching Practitioners Program will be finalized by December 23rd and the program will begin in January 2027. Two applicants will be selected to enter the Bioinformatics Teaching Practitioners Program.
 
 To apply, please complete the [Google Form](https://forms.gle/9NY1k67Qon9ncdAVA). You will be asked to upload the following:
 
