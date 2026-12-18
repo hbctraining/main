@@ -104,7 +104,7 @@ Priority is given to Harvard researchers who are:
 - at the Harvard School of Dental Medicine, with grants administered by HMS Gordon Hall OR
 - an HMS graduate student OR 
 - affiliated with [Harvard Cancer Center (HCC](https://www.hcc.harvard.edu/)) OR
-- affiliated with BIDMC
+- affiliated with BIDMC OR
 - an AIDS researcher affiliated with Harvard University Center for AIDS Research (CFAR)
 
 *If you are unsure of your eligibility, please register anyway and we will get back to you.*
