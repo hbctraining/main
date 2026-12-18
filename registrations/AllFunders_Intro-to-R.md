@@ -5,13 +5,13 @@
 <!-- ### **IN-PERSON (Longwood Medical Area) Workshop dates and times:** -->
 ### **ONLINE (Zoom) Workshop dates and times:** 
 
-**Tuesday, May 4, 2027**: 9:30 AM - 12 PM
+**Tuesday, January 12, 2027**: 9:30 AM - 12 PM
 
-**Friday, May 7, 2027**: 9:30 AM - 12 PM
+**Friday, January 15, 2027**: 9:30 AM - 12 PM
 
-**Tuesday, May 11, 2027**: 9:30 AM - 12 PM
+**Tuesday, January 19, 2027**: 9:30 AM - 12 PM
 
-**Friday, May 14, 2027**: 9:30 AM - 12 PM
+**Friday, January 22, 2027**: 9:30 AM - 12 PM
 
 _Instruction will be **mostly learner-centric**, requiring a time commitment between the workshop sessions!_
 
@@ -64,7 +64,7 @@ Researchers who:
 
 There is a ***non-refundable*** and ***non-transferable*** registration fee for this workshop*. After registering below, you will receive an email within 1 week with a link to pay.
 
-Priority is given to Harvard Quad and DF/HCC researchers, who are subsidized for this workshop at a price of $50. Others interested in our workshops can find [our prices here](https://hsph.harvard.edu/research/bioinformatics/training/workshop-pricing/) and should register below.
+Priority is given to Harvard Quad, BIDMC, DF/HCC researchers who are subsidized for this workshop at a price of $20. Others interested in our workshops can find [our prices here](https://hsph.harvard.edu/research/bioinformatics/training/workshop-pricing/) and should register below.
 
 > **NOTE**: _You will not have a reserved seat for this workshop until you pay the registration fee_. Please make sure you pay within the time stated in that email, else you will lose your spot to someone on the waitlist.
 
@@ -86,7 +86,7 @@ Please make sure you **take the following into account when signing up** for the
 </div>
 
 <div style="text-align:center">
-	 (Registration opens 2-3 weeks before the start of the workshop.)
+	 (Registration opens 3-4 weeks before the start of the workshop.)
 </div>  
 
 <!-- 
@@ -103,8 +103,8 @@ Priority is given to Harvard researchers who are:
 - at the Harvard Medical School in a lab on the Quad, with grants administered by HMS Gordon Hall OR
 - at the Harvard School of Dental Medicine, with grants administered by HMS Gordon Hall OR
 - an HMS graduate student OR 
-- affiliated with [Dana-Farber / Harvard Cancer Center (DF/HCC](https://www.dfhcc.harvard.edu)) OR
-- an AIDS researcher affiliated with Harvard Center for AIDS Research (CFAR)
+- affiliated with [Harvard Cancer Center (HCC](https://www.hcc.harvard.edu/)) OR
+- an AIDS researcher affiliated with Harvard University Center for AIDS Research (CFAR)
 
 *If you are unsure of your eligibility, please register anyway and we will get back to you.*
 
