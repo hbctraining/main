@@ -2,7 +2,7 @@
 
 Due to funding constraints, the following guidelines have been set out to help provide equitable seat allocations across the BIDMC community in the HBC workshops:
 
-- Each PI is allocated four seats in individual HBC workshops in a given year with each year ending in October. Once a PI exceeds this number, the costs of workshops will resort to External Academic pricing.
+- Each PI is allocated four seats in individual HBC workshops in a given year with each year beginning in October. Once a PI exceeds this number, the costs of workshops will resort to External Academic pricing.
 - Registration will close one week prior to the workshop
 - If the number of BIDMC registrants exceed the allocated BIDMC seats for a workshop:
   - Individuals will be checked for alternative affiliations (HMS Quad A, HCC, CFAR) that may grant them access to the workshops if slots are available within these affiliations
