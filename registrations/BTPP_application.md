@@ -52,7 +52,11 @@ Prior teaching experience is welcome but not required.
 
 Applications are due on December 16th. Decisions for acceptance to the Bioinformatics Teaching Practitioners Program will be finalized by December 23rd and the program will begin in January 2027. Two applicants will be selected to enter the Bioinformatics Teaching Practitioners Program.
 
+The application period has ended.
+
+<!-- 
 To apply, please complete the [Google Form](https://forms.gle/9NY1k67Qon9ncdAVA). You will be asked to upload the following:
+-->
 
 ### Bioinformatics statement (1 page)
 
